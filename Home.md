@@ -1,1 +1,1 @@
-Welcome to the WOG3_MapTools wiki!
+### WOG Map Tools Documentation Wiki
