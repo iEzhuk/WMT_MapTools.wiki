@@ -18,7 +18,7 @@
 * время на подготовку
 * удаление не занятых слотов
 
-## Vehicle Module 
+## [Vehicle Module](https://github.com/iEzhuk/WOG3_MapTools/wiki/Module-vehicle) 
 **Модуль отвечает за взаимодействие с техникой**
 * полевой ремонт
 * отображение списка экипажа в технике
