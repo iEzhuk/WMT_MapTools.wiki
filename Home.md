@@ -1,6 +1,6 @@
 # WOG Map Tools Documentation Wiki
 
-## Main Module 
+## [Main Module](https://github.com/iEzhuk/WOG3_MapTools/wiki/Module-main) 
 **Модуль отвечает за основные параметры миссии**
 * настройка дальность видимости 
 * контроль потери личного состава 
