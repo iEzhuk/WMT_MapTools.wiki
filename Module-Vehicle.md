@@ -9,4 +9,5 @@
 Классы ремонтников | Классы техники 
 ------- | ----------
 `B_CREW_F,I_CREW_F,O_CREW_F` | Car, Tank, Ship
+`O_ENGINEER_F,B_ENGINEER_F,I_ENGINEER_F,B_SOLDIER_REPAIR_F,I_SOLDIER_REPAIR_F,O_SOLDIER_REPAIR_F,B_G_ENGINEER_F` | Car, Tank, Ship, Air
 
