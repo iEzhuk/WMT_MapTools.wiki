@@ -1,2 +1,8 @@
-Полевой ремонт
----
+### По-умолчанию
+Даже если не поставить модуль на карту, мод отключает возможность ремонта инженерами техники всех сторон, а именно классами `B_CTRG_soldier_engineer_exp_F, B_soldier_repair_F, O_engineer_U_F, O_engineer_F, O_soldier_repair_F, O_soldierU_repair_F, I_engineer_F, I_soldier_repair_F, I_G_engineer_F, B_G_engineer_F, O_G_engineer_F, B_engineer_F, B_Story_Engineer_F`
+
+### Полевой ремонт
+Для полевого ремонта нужен 1 ToolKit (первый ремонт любой техники можно делать бесплатно). Выполнять его могут все.
+
+
+
