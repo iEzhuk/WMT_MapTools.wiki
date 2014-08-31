@@ -11,7 +11,7 @@
 * отключение ИИ
 * статистика
 
-## Time Module 
+## [Time Module](https://github.com/iEzhuk/WOG3_MapTools/wiki/Module-Time) 
 **Модуль отвечает за контроль времени на миссии**
 * время на миссию
 * побеждающая сторона 
