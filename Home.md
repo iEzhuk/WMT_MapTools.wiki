@@ -1,4 +1,4 @@
-# WOG Map Tools Documentation
+# WMT Map Tools Documentation
 
 ## [Main Module](https://github.com/iEzhuk/WOG3_MapTools/wiki/Module-main) 
 **Модуль отвечает за основные параметры миссии**
