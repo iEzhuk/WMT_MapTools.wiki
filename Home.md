@@ -2,8 +2,8 @@
     <caption><h3>WMT Map Tools</h3></caption>
     <thead>
         <tr>
-            <th scope="col" align="center" width="40%">Модуль</th>
-            <th scope="col" align="center" width="60%">Описание</th>
+            <th scope="col" align="center" width="35%">Модуль</th>
+            <th scope="col" align="center" width="65%">Описание</th>
        </tr>
     </thead>
     <tbody>
