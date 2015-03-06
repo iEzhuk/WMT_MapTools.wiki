@@ -1,4 +1,4 @@
-<table border="1">
+<table border="0">
     <caption><h3>WMT Map Tools</h3></caption>
     <thead>
         <tr>
