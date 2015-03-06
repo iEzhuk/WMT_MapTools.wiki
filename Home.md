@@ -12,7 +12,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/Module-main">Main</a></strong>
             </td>
             <td valign="top">
-                настройка основных параметров миссии
+                основные параметры миссии
             </td>
         </tr>
     </tbody>
@@ -22,7 +22,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/Module-Time">Time</a></strong>
             </td>
             <td valign="top">
-                настройка временных ограничений
+                временные ограничения
             </td>
         </tr>
     </tbody>
@@ -32,7 +32,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/Module-vehicle">Vehicle</a></strong>
             </td>
             <td valign="top">
-                настройка функций изменяющих взаимодействия с техникой
+                взаимодействие с техникой
             </td>
         </tr>
     </tbody>
@@ -42,7 +42,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/">Start Position</a></strong>
             </td>
             <td valign="top">
-                настройка выбора стартовой позиции
+                выбор стартовой позиции
             </td>
         </tr>
     </tbody>
@@ -52,7 +52,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/">Task: Point</a></strong>
             </td>
             <td valign="top">
-                настройка зона для обороны и захвата
+                зона для обороны и захвата
             </td>
         </tr>
     </tbody>
@@ -62,7 +62,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/">Task: Capture Point</a></strong>
             </td>
             <td valign="top">
-                завершение миссии после захвата определенного количества зон 
+                захват определенного количества зон 
             </td>
         </tr>
     </tbody>
@@ -72,7 +72,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/">Task: Arrived</a></strong>
             </td>
             <td valign="top">
-                завершение миссии после достижения объектов определенной зоны
+                доставка объектов в определенную зону
             </td>
         </tr>
     </tbody>
@@ -82,7 +82,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/">Task: Destroy</a></strong>
             </td>
             <td valign="top">
-                завершение миссии после уничтожения объектов
+                уничтожение объектов
             </td>
         </tr>
     </tbody>
@@ -92,7 +92,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/">Task: VIP</a></strong>
             </td>
             <td valign="top">
-                завершение миссии после уничтожения випов, находящихся в определенной зоне 
+                уничтожение випов в определенной зоне 
             </td>
         </tr>
     </tbody>
@@ -102,7 +102,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/">Task: Compose</a></strong>
             </td>
             <td valign="top">
-                завершение миссии после выполнения, синхронизированных с модулем, задач 
+                выполнение нескольких задач 
             </td>
         </tr>
     </tbody>
