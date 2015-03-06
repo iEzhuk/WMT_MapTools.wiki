@@ -159,11 +159,11 @@
 </table>
 
 <table border="0">
-    <caption><h3>Дополнительный функцианал</h3></caption>
+    <caption><h3>Дополнительный функционал</h3></caption>
     <thead>
         <tr>
-            <th scope="col" align="center" width="25%">Функция</th>
-            <th scope="col" align="center" width="75%">Описание</th>
+            <th scope="col" align="center" width="35%">Функция</th>
+            <th scope="col" align="center" width="65%">Описание</th>
        </tr>
     </thead>
     <tbody>
