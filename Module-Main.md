@@ -160,7 +160,7 @@
 </table>
 
 <table border="0">
-    <caption><h3>Дополнительный функционал</h3></caption>
+    <caption><h3>Встроенный функционал</h3></caption>
     <thead>
         <tr>
             <th scope="col" align="center" width="35%">Функция</th>
