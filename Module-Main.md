@@ -2,8 +2,8 @@
     <caption><h3>Main module</h3></caption>
     <thead>
         <tr>
-            <th scope="col" align="center" width="25%">Параметр</th>
-            <th scope="col" align="center" width="75%">Описание</th>
+            <th scope="col" align="center" width="35%">Параметр</th>
+            <th scope="col" align="center" width="65%">Описание</th>
        </tr>
     </thead>
     <tbody>
