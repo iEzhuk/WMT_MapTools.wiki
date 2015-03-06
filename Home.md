@@ -2,8 +2,8 @@
     <caption><h3>WMT Map Tools</h3></caption>
     <thead>
         <tr>
-            <th scope="col" align="center" width="35%">Модуль</th>
-            <th scope="col" align="center" width="65%">Описание</th>
+            <th scope="col" align="center" width="30%">Модуль</th>
+            <th scope="col" align="center" width="70%">Описание</th>
        </tr>
     </thead>
     <tbody>
@@ -92,7 +92,7 @@
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/">Task: VIP</a></strong>
             </td>
             <td valign="top">
-                уничтожение випов в определенной зоне 
+                уничтожение випов в зоне 
             </td>
         </tr>
     </tbody>
