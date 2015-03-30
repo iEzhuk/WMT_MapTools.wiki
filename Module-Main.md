@@ -199,7 +199,9 @@
                 <li><code>wmt_civ_</code></li>
                 <br>
                 :warning: <strong>civilian</strong> не считаются союзниками для какой-либо стороны. <br>
-				:warning: Регистр символов в названии имеет значение
+				:warning: Регистр символов в названии имеет значение<br><br>
+		<strong>Пример:</strong><br>
+			<code>wmt_west_marker</code>
             </td>
         </tr>
     </tbody>
@@ -210,7 +212,10 @@
             </td>
             <td valign="top">
 				Маркеры, название которых начинается с <code>wmt_</code> и заканчивается на <code>_del</code> делаются невидимыми автоматически при окончании фризтайма.<br>
-				:warning: Регистр символов в названии имеет значение
+				:warning: Регистр символов в названии имеет значение<br><br>
+				<strong>Пример:</strong><br>
+				     <code>wmt_marker_del</code>
+				    
             </td>
         </tr>
     </tbody>	
