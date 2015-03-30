@@ -198,10 +198,21 @@
                 <li><code>wmt_res_</code></li>
                 <li><code>wmt_civ_</code></li>
                 <br>
-                :warning: <strong>civilian</strong> не считаются союзниками для какой-либо стороны.    
+                :warning: <strong>civilian</strong> не считаются союзниками для какой-либо стороны. 
+				:warning: Регистр символов в названии имеет значение
             </td>
         </tr>
     </tbody>
+    <tbody>
+        <tr>
+            <td valign="top">
+                :black_small_square: <code>Временные маркеры (Удаляются после окончания фризтайма)</code>
+            </td>
+            <td valign="top">
+				Маркеры, название которых начинается с (регистр имеет значение)  `wmt_` и заканчивается на `_del` делаются невидимыми автоматически при окончании фризтайма.
+            </td>
+        </tr>
+    </tbody>	
     <tbody>
         <tr>
             <td valign="top">
