@@ -29,16 +29,6 @@
     <tbody>
         <tr>
             <td valign="top">
-                <strong><a href="/iEzhuk/WMT_MapTools/wiki/Module-vehicle">Vehicle</a></strong>
-            </td>
-            <td valign="top">
-                взаимодействие с техникой
-            </td>
-        </tr>
-    </tbody>
-    <tbody>
-        <tr>
-            <td valign="top">
                 <strong><a href="/iEzhuk/WMT_MapTools/wiki/">Start Position</a></strong>
             </td>
             <td valign="top">
